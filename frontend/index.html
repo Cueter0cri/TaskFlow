@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F8FC">
+  <title>Обзор · TaskFlow</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script type="module" src="/static/js/app.js"></script>
+</head>
+<body>
+  <div class="layout" id="workspace">
+    <aside class="sidebar">
+      <a class="brand" href="#overview"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#logo"></use></svg></span><span>TaskFlow</span></a>
+      <div class="sidebar-main">
+        <p class="nav-caption">Рабочее пространство</p>
+        <nav class="navigation" aria-label="Основное меню">
+          <a href="#overview" aria-current="page"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#dashboard"></use></svg><span>Обзор</span></a>
+          <a href="#tasks"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#tasks"></use></svg><span>Мои задачи</span></a>
+          <a href="#categories"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#tag"></use></svg><span>Категории</span></a>
+          <a href="#profile"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#user"></use></svg><span>Личный кабинет</span></a>
+        </nav>
+      </div>
+      <div class="sidebar-footer">
+        <div class="account">
+          <span class="avatar" id="account-avatar" aria-hidden="true">…</span>
+          <div class="account-text"><strong id="account-name">Загрузка…</strong><small id="account-email"></small></div>
+        </div>
+        <button class="nav-action" id="logout" type="button"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#logout"></use></svg><span>Выход</span></button>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumb"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#layers"></use></svg><span>Рабочее пространство</span><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#chevron"></use></svg><strong id="crumb">Обзор</strong></div>
+        <span class="header-date"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#calendar"></use></svg><time id="today"></time></span>
+      </header>
+      <main class="content" id="main" aria-busy="true">
+        <div class="page-heading">
+          <div><h1 id="page-title">Обзор</h1><p id="page-description">Статистика задач и ближайшие сроки</p></div>
+          <button class="button primary" id="page-action" type="button"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#plus"></use></svg><span>Новая задача</span></button>
+        </div>
+        <div id="view"><div class="panel state" role="status">Загрузка…</div></div>
+      </main>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><h2 id="dialog-title"></h2><button class="icon-button" id="dialog-close" type="button" aria-label="Закрыть"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#close"></use></svg></button></div>
+    <div id="dialog-body"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

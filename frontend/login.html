@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вход · TaskFlow</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<script type="module" src="/static/js/auth.js"></script>
+</head>
+<body class="auth-page" data-mode="login">
+<aside class="auth-side">
+  <a class="brand" href="/"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#logo"></use></svg></span><span>TaskFlow</span></a>
+  <div class="auth-intro">
+    <h1>Все задачи<br>в одном месте.</h1>
+    <p>Планируйте учёбу, работу и личные дела. Следите за сроками и выполнением.</p>
+    <div class="auth-preview" aria-hidden="true">
+      <div><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#check"></use></svg> <span>Подготовить отчёт по практике</span></div>
+      <div><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#progress"></use></svg> <span>Обновить портфолио</span></div>
+      <div><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#calendar"></use></svg> <span>Запланировать следующую неделю</span></div>
+    </div>
+  </div>
+</aside>
+<main class="auth-main">
+  <section class="auth-content" aria-labelledby="auth-title">
+    <h2 id="auth-title">Войти в TaskFlow</h2>
+    <p class="muted">Введите email и пароль, чтобы продолжить.</p>
+    <form id="auth-form">
+      <label>Email<input type="email" name="email" autocomplete="username" maxlength="254" placeholder="name@example.com" required></label>
+      <label>Пароль<input type="password" name="password" autocomplete="current-password" minlength="1" maxlength="128" placeholder="Ваш пароль" required></label>
+      <p class="form-error" role="alert" hidden></p>
+      <button class="button primary wide" type="submit">Войти <svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#arrow"></use></svg></button>
+    </form>
+    <p class="auth-switch">Впервые в TaskFlow? <a href="/register">Зарегистрироваться</a></p>
+  </section>
+</main></body></html>

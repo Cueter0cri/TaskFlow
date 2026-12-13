@@ -1,0 +1,13 @@
+services:
+  taskflow:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      TASKFLOW_JWT_SECRET: ${TASKFLOW_JWT_SECRET:-}
+      TASKFLOW_TOKEN_MINUTES: ${TASKFLOW_TOKEN_MINUTES:-120}
+    volumes:
+      - taskflow-data:/app/data
+
+volumes:
+  taskflow-data:

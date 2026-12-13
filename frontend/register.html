@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Регистрация · TaskFlow</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<script type="module" src="/static/js/auth.js"></script>
+</head>
+<body class="auth-page" data-mode="register">
+<aside class="auth-side">
+  <a class="brand" href="/"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#logo"></use></svg></span><span>TaskFlow</span></a>
+  <div class="auth-intro">
+    <h1>Все задачи<br>в одном месте.</h1>
+    <p>Планируйте учёбу, работу и личные дела. Следите за сроками и выполнением.</p>
+    <div class="auth-preview" aria-hidden="true">
+      <div><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#check"></use></svg> <span>Подготовить отчёт по практике</span></div>
+      <div><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#progress"></use></svg> <span>Обновить портфолио</span></div>
+      <div><svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#calendar"></use></svg> <span>Запланировать следующую неделю</span></div>
+    </div>
+  </div>
+</aside>
+<main class="auth-main">
+  <section class="auth-content" aria-labelledby="auth-title">
+    <h2 id="auth-title">Создать аккаунт</h2>
+    <p class="muted">Заполните данные, чтобы начать планировать задачи.</p>
+    <form id="auth-form">
+      <label>Имя<input name="name" autocomplete="name" maxlength="80" placeholder="Например, Анна" required></label>
+      <label>Email<input type="email" name="email" autocomplete="username" maxlength="254" placeholder="name@example.com" required></label>
+      <label>Пароль<input type="password" name="password" autocomplete="new-password" minlength="8" maxlength="128" placeholder="Не менее 8 символов" required></label>
+      <p class="form-error" role="alert" hidden></p>
+      <button class="button primary wide" type="submit">Создать аккаунт <svg class="icon" aria-hidden="true"><use href="/static/assets/icons.svg#arrow"></use></svg></button>
+    </form>
+    <p class="auth-switch">Уже есть аккаунт? <a href="/login">Войти</a></p>
+  </section>
+</main></body></html>
